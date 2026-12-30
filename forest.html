@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forest - Save Nature</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5ed;
+    color: #fff;
+}
+
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #123c28;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #b7e48a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b7e48a;
+}
+
+.hero {
+    height: 85vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600")
+    center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    background: #8ac65a;
+    color: #123c28;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+    color: #24442e;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0002;
+    padding-bottom: 25px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 20px;
+    color: #245c35;
+}
+
+.card p {
+    padding: 0 18px;
+    line-height: 1.6;
+}
+
+.donate {
+    background: #17472e;
+    color: white;
+}
+
+.donate p {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #0c281b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌳 FOREST</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#trees">Nature</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Save Our Forest</h1>
+    <p>
+        Forests are the lungs of our planet.
+        Protect nature, save wildlife and make
+        the Earth a greener place.
+    </p>
+    <a href="#about" class="btn">Explore More</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our Forest</h2>
+    <p>
+        Forests are one of the most important natural
+        resources on Earth. They provide oxygen, protect
+        wildlife, maintain climate balance and support
+        millions of living organisms. Let us protect
+        forests for future generations.
+    </p>
+</section>
+
+<section id="trees">
+    <h2>Explore Nature</h2>
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600">
+            <h3>Green Forest</h3>
+            <p>Forests provide fresh air and a healthy environment.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600">
+            <h3>Wildlife</h3>
+            <p>Forests provide homes for many beautiful animals.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600">
+            <h3>Nature</h3>
+            <p>Nature gives us peace, beauty and life.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="donate" id="contact">
+    <h2>Save Trees, Save Life!</h2>
+    <p>Let's work together to make our planet greener.</p>
+    <button class="btn" onclick="joinUs()">Join Us</button>
+</section>
+
+<footer>
+    <p>© 2026 Forest Website | Save Nature 🌍</p>
+</footer>
+
+<script>
+function joinUs() {
+    alert("Thank you for supporting our forests! 🌳");
+}
+</script>
+
+</body>
+</html>
